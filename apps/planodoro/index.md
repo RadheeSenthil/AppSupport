@@ -2,6 +2,6 @@
 
 Welcome to the support page for Planodoro.
 
-## Pages
+## Support
 
-- [Support](./support.md)
+- [Support](./support/)
