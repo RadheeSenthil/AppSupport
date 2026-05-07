@@ -2,6 +2,7 @@
 
 Welcome to the support page for Planodoro.
 
-## Support
+## Pages
 
 - [Support](./support/)
+- [Privacy](./privacy/)
